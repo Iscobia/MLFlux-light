@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <title>Ton espace de reconnexion visuelle — Deck découverte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script defer src="./oracle-deck.js"></script>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; margin: 0; }
+    body {
+      padding: clamp(12px, 3vw, 36px);
+      background: transparent;
+      color: #283a34;
+      font-family: 'Lora', Georgia, serif;
+    }
+    main { width: min(1120px, 100%); margin: 0 auto; }
+    oracle-deck { display: block; background: transparent; }
+  </style>
+</head>
+<body>
+  <main>
+    <oracle-deck cards-base="./cards/">
+      <span slot="title">Ton espace de reconnexion visuelle</span>
+      <span slot="subtitle">L’Oracle des Mille Lys &amp; La Forme du Flux — Deck découverte</span>
+      <span slot="description">Explore les cartes librement et laisse les associations se former. Aucune interprétation n’est fournie.</span>
+      <span slot="deck-label">Ton paquet</span>
+      <script type="application/json" slot="translations">
+        {
+          "gameLabel": "Jeu de cartes découverte",
+          "toolbarLabel": "Actions du paquet",
+          "present": "Présenter les cartes",
+          "hide": "Masquer les cartes",
+          "random": "Tirer une carte au hasard",
+          "toolbarStats": "{{count}} cartes · {{used}}/{{limit}} tirages aléatoires aujourd’hui",
+          "shuffleAria": "Mélanger le paquet en touchant ou cliquant dessus",
+          "deckHelp": "touche-le pour le mélanger",
+          "selectHeading": "Choisis une carte",
+          "selectIntro": "Les faces apparaissent seulement après ton choix.",
+          "pickerAria": "Choisir parmi les cartes présentées",
+          "chooseCardAria": "Choisir une carte",
+          "workspaceTitle": "Ton espace de tirage",
+          "workspaceAria": "Espace où déplacer et disposer les cartes",
+          "cardAlt": "Carte {{id}}",
+          "cardCount": "{{count}}/{{limit}} cartes révélées",
+          "zoomLabel": "Zoom des cartes",
+          "emptyFirst": "Les cartes que tu choisis apparaîtront ici.",
+          "emptySecond": "Déplace-les librement pour créer ta propre disposition.",
+          "moveCardAria": "Déplacer la carte révélée",
+          "restartLabel": "Effacer le tableau",
+          "restartAria": "Recommencer et vider le tableau",
+          "restartTitle": "Recommencer",
+          "footnote": "Un support de réflexion personnelle, à utiliser avec mesure. Il ne remplace pas un accompagnement professionnel.",
+          "dailyTitle": "Une pause pour aujourd’hui",
+          "dailyText": "Tu as effectué tes trois tirages aléatoires du jour. Accorde-toi un temps d’observation et reviens demain.",
+          "cardsTitle": "Le tableau est complet",
+          "cardsText": "Tu as atteint 25 cartes dans ce tableau. Prends le temps d’observer les associations avant de recommencer.",
+          "emptyTitle": "Toutes les cartes sont posées",
+          "emptyText": "Les 48 cartes ont été révélées. Recommence pour ouvrir un nouveau tableau.",
+          "closeNotice": "J’ai compris"
+        }
+      </script>
+    </oracle-deck>
+  </main>
+</body>
+</html>
